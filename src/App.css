@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap');
+
+:root {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  text-align: Center;
+
+  color-scheme: light dark;
+  color: white;
+  background: rgb(28, 28, 34);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  margin: 0;
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+.Header {
+  display: flex;
+  align-items: center;
+  width: 100vw;
+  height: 650px;
+
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.MainTitle {
+  width: 100vw;
+}
+
+.MainTitle h1 {
+  font-family: "Fredericka the Great";
+  font-size: 150px;
+  filter: drop-shadow(0 3px 3px black);
+}
